@@ -1,9 +1,0 @@
----
----
-
-@import "{{ site.theme }}";
-
-/* Wider page so the five-column question table fits. */
-.container-lg { max-width: 1280px; }
-td img { max-width: none; }
-td:nth-last-child(-n+2), th:nth-last-child(-n+2) { white-space: nowrap; }
