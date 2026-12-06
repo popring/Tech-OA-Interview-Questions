@@ -33,6 +33,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <!-- question-pages:start -->
 <sub>第 1 页 · [下一页 →](question-bank/page-2.md)</sub>
 <!-- question-pages:end -->
+
 | 公司 | OA / 面试题 | 题型 | 练习 | 更新日期 |
 | :-- | :-- | :-- | :-: | :-- |
 |**Pinterest / Amazon / Zoom / Goldman Sachs / Meta / Adobe / Rippling / Plaud / Nextdoor / Bloomberg LP / Meesho**|[设计关注式信息流服务](https://www.fastprep.io/system-design/following-news-feed-service)<br><sub>Design a Following News Feed Service</sub>|系统设计|[![练习][p]](https://www.fastprep.io/system-design/following-news-feed-service)|🔥 2026-12-05|
@@ -1439,4 +1440,5 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**amo**|[分隔符解析字符串迭代器](https://www.fastprep.io/problems/amo-delimiter-string-iterator)<br><sub>Delimiter-Parsing String Iterator</sub>|算法|[![练习][p]](https://www.fastprep.io/problems/amo-delimiter-string-iterator)|2026-09-30|
 |**Atlassian**|[最长连续活跃天数](https://www.fastprep.io/problems/atlassian-longest-consistent-activity-streak)<br><sub>Longest Consistent Activity Streak</sub>|算法|[![练习][p]](https://www.fastprep.io/problems/atlassian-longest-consistent-activity-streak)|2026-09-30|
 |**Navi**|[找到 K 个最接近的元素](https://www.fastprep.io/problems/navi-find-k-closest-elements)<br><sub>Find K Closest Elements in a Sorted Array</sub>|算法|[![练习][p]](https://www.fastprep.io/problems/navi-find-k-closest-elements)|2026-09-30|
+
 <a id="bottom"></a>

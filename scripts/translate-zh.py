@@ -207,7 +207,9 @@ def nav(page_number: int, previous_href: str | None, next_href: str | None) -> s
 
 
 def table(header: str, divider: str, rows: Sequence[str]) -> str:
-    return "\n".join([header, divider, *rows, BOTTOM_ANCHOR]) + "\n"
+    # Blank lines around the table: GitHub Pages (kramdown) drops the whole
+    # table when another block touches it; github.com renders either way.
+    return "\n".join([header, divider, *rows, "", BOTTOM_ANCHOR]) + "\n"
 
 
 def render_question_pages(prefix: str, rows: list[str]) -> dict[Path, str]:
@@ -227,7 +229,7 @@ def render_question_pages(prefix: str, rows: list[str]) -> dict[Path, str]:
                     "[p]: ../assets/practice-button.svg",
                 ]
             )
-        return head + "\n" + table(TABLE_HEADER, TABLE_DIVIDER, page_rows)
+        return head + "\n\n" + table(TABLE_HEADER, TABLE_DIVIDER, page_rows)
 
     pages = paginate_rows(
         rows, render, target_bytes=PAGE_TARGET_BYTES, hard_limit_bytes=PAGE_HARD_LIMIT_BYTES

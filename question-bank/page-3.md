@@ -7,6 +7,7 @@
 <sub>按时间倒序 · 🔥 两周内 · 🆕 45 天内 · 题目标题为中文翻译，下方小字为英文原题名</sub>
 
 [p]: ../assets/practice-button.svg
+
 | 公司 | OA / 面试题 | 题型 | 练习 | 更新日期 |
 | :-- | :-- | :-- | :-: | :-- |
 |**NVIDIA**|[有效的括号序列](https://www.fastprep.io/problems/nvidia-valid-bracket-sequence)<br><sub>Valid Bracket Sequence</sub>|算法|[![练习][p]](https://www.fastprep.io/problems/nvidia-valid-bracket-sequence)|2026-07-16|
@@ -1543,4 +1544,5 @@
 |**ZipRecruiter**|[每次建造后最长连续房屋数](https://www.fastprep.io/problems/ziprecruiter-longest-house-segment-after-builds)<br><sub>Longest Contiguous Houses After Each Build</sub>|算法|[![练习][p]](https://www.fastprep.io/problems/ziprecruiter-longest-house-segment-after-builds)|2024-09-11|
 |**ZipRecruiter**|[替换每第 N 个辅音](https://www.fastprep.io/problems/ziprecruiter-replace-every-nth-consonant)<br><sub>Replace Every Nth Consonant</sub>|算法|[![练习][p]](https://www.fastprep.io/problems/ziprecruiter-replace-every-nth-consonant)|2024-09-11|
 |**ZipRecruiter**|[保留端点和严格局部最大值](https://www.fastprep.io/problems/ziprecruiter-endpoints-and-local-maxima)<br><sub>Keep Endpoints and Strict Local Maxima</sub>|算法|[![练习][p]](https://www.fastprep.io/problems/ziprecruiter-endpoints-and-local-maxima)|2024-09-10|
+
 <a id="bottom"></a>

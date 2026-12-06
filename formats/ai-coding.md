@@ -255,4 +255,5 @@
 |**Nutanix**|[修复带等待队列的多线程文件合并](https://www.fastprep.io/project-coding/nutanix-repair-multi-file-chunked-writer)<br><sub>Repair Multi-Threaded File Merging with a Waiting Queue</sub>|[![练习][p]](https://www.fastprep.io/project-coding/nutanix-repair-multi-file-chunked-writer)|2018-09-26|
 |**Nutanix**|[修复会去重的链表归并排序](https://www.fastprep.io/project-coding/nutanix-repair-linked-list-merge-sort-unique)<br><sub>Repair a Linked-List Merge Sort That Removes Duplicates</sub>|[![练习][p]](https://www.fastprep.io/project-coding/nutanix-repair-linked-list-merge-sort-unique)|2018-08-17|
 |**Capital One**|[加密文件夹中的每个客户文件](https://www.fastprep.io/project-coding/capital-one-encrypt-customer-files)<br><sub>Encrypt Every Customer File in a Folder</sub>|[![练习][p]](https://www.fastprep.io/project-coding/capital-one-encrypt-customer-files)|2017-02-21|
+
 <a id="bottom"></a>

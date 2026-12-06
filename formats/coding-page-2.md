@@ -1615,4 +1615,5 @@
 |**Amazon**|[计算总行驶距离](https://www.fastprep.io/problems/amazon-calculate-total-distance-travelled)<br><sub>Calculate Total Distrance Travelled</sub>|[![练习][p]](https://www.fastprep.io/problems/amazon-calculate-total-distance-travelled)|2024-09-19|
 |**Salesforce**|[查找所有整数对](https://www.fastprep.io/problems/salesforce-find-all-pairs-of-integers)<br><sub>Find All Pairs of Integers</sub>|[![练习][p]](https://www.fastprep.io/problems/salesforce-find-all-pairs-of-integers)|2024-09-19|
 |**Salesforce**|[最长子串](https://www.fastprep.io/problems/salesforce-minimize-length-of-longest-substring)<br><sub>Longest Substring</sub>|[![练习][p]](https://www.fastprep.io/problems/salesforce-minimize-length-of-longest-substring)|2024-09-19|
+
 <a id="bottom"></a>

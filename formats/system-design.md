@@ -789,4 +789,5 @@
 |**Patreon**|[设计 iOS 照片分享应用](https://www.fastprep.io/system-design/mobile-photo-sharing-app)<br><sub>Design a Photo-Sharing iOS App</sub>|[![练习][p]](https://www.fastprep.io/system-design/mobile-photo-sharing-app)|2018-03-01|
 |**ZipRecruiter**|[设计社区 URL 短链接服务](https://www.fastprep.io/system-design/community-url-shortening-service)<br><sub>Design a Community URL Shortening Service</sub>|[![练习][p]](https://www.fastprep.io/system-design/community-url-shortening-service)|2017-02-03|
 |**Zillow**|[设计大数据集的内存高效加载](https://www.fastprep.io/system-design/memory-efficient-large-dataset-load)<br><sub>Design Memory-Efficient Loading of a Large Dataset</sub>|[![练习][p]](https://www.fastprep.io/system-design/memory-efficient-large-dataset-load)|2015-04-01|
+
 <a id="bottom"></a>

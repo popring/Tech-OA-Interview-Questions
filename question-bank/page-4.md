@@ -7,6 +7,7 @@
 <sub>按时间倒序 · 🔥 两周内 · 🆕 45 天内 · 题目标题为中文翻译，下方小字为英文原题名</sub>
 
 [p]: ../assets/practice-button.svg
+
 | 公司 | OA / 面试题 | 题型 | 练习 | 更新日期 |
 | :-- | :-- | :-- | :-: | :-- |
 |**ZipRecruiter**|[统计近似规则的矩阵十字](https://www.fastprep.io/problems/ziprecruiter-nearly-regular-crosses)<br><sub>Count Nearly Regular Matrix Crosses</sub>|算法|[![练习][p]](https://www.fastprep.io/problems/ziprecruiter-nearly-regular-crosses)|2024-09-10|
@@ -1397,4 +1398,5 @@
 |**Xilinx**|[带复位与使能的时钟计数器](https://www.fastprep.io/problems/xilinx-clocked-counter)<br><sub>Clocked Counter with Reset and Enable</sub>|算法|[![练习][p]](https://www.fastprep.io/problems/xilinx-clocked-counter)|2015-04-21|
 |**Zillow**|[设计大数据集的内存高效加载](https://www.fastprep.io/system-design/memory-efficient-large-dataset-load)<br><sub>Design Memory-Efficient Loading of a Large Dataset</sub>|系统设计|[![练习][p]](https://www.fastprep.io/system-design/memory-efficient-large-dataset-load)|2015-04-01|
 |**Morgan Stanley**|[设计有状态的购物车条目](https://www.fastprep.io/low-level-design/stateful-shopping-cart-lines)<br><sub>Design Stateful Shopping Cart Lines</sub>|低层设计|[![练习][p]](https://www.fastprep.io/low-level-design/stateful-shopping-cart-lines)|2014-09-14|
+
 <a id="bottom"></a>

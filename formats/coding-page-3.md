@@ -1287,4 +1287,5 @@
 |**Intuit**|[让字符串成为回文串的最少插入次数](https://www.fastprep.io/problems/intuit-minimum-palindrome-insertions)<br><sub>Minimum Insertions to Make a Palindrome</sub>|[![练习][p]](https://www.fastprep.io/problems/intuit-minimum-palindrome-insertions)|2016-02-08|
 |**Intuit**|[统计牧场动物排布数](https://www.fastprep.io/problems/intuit-pasture-animal-arrangements)<br><sub>Count Pasture Animal Arrangements</sub>|[![练习][p]](https://www.fastprep.io/problems/intuit-pasture-animal-arrangements)|2016-02-08|
 |**Xilinx**|[带复位与使能的时钟计数器](https://www.fastprep.io/problems/xilinx-clocked-counter)<br><sub>Clocked Counter with Reset and Enable</sub>|[![练习][p]](https://www.fastprep.io/problems/xilinx-clocked-counter)|2015-04-21|
+
 <a id="bottom"></a>

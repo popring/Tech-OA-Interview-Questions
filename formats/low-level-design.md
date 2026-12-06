@@ -252,4 +252,5 @@
 |**Headlands Technologies**|[设计增量式格点覆盖跟踪器](https://www.fastprep.io/low-level-design/lattice-segment-coverage-tracker)<br><sub>Design an Incremental Lattice Coverage Tracker</sub>|[![练习][p]](https://www.fastprep.io/low-level-design/lattice-segment-coverage-tracker)|2018-04-17|
 |**Morgan Stanley**|[设计员工用户名与出生日期规则](https://www.fastprep.io/low-level-design/employee-username-birthdate-rules)<br><sub>Design Employee Username and Birth Date Rules</sub>|[![练习][p]](https://www.fastprep.io/low-level-design/employee-username-birthdate-rules)|2015-10-10|
 |**Morgan Stanley**|[设计有状态的购物车条目](https://www.fastprep.io/low-level-design/stateful-shopping-cart-lines)<br><sub>Design Stateful Shopping Cart Lines</sub>|[![练习][p]](https://www.fastprep.io/low-level-design/stateful-shopping-cart-lines)|2014-09-14|
+
 <a id="bottom"></a>
