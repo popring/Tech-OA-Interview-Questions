@@ -1,0 +1,58 @@
+name: Sync Chinese question bank
+
+on:
+  schedule:
+    - cron: "47 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - translations/**
+      - scripts/translate-zh.py
+      - scripts/question_bank_pages.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-zh-question-bank
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out this repository
+        uses: actions/checkout@v6
+
+      - name: Check out the English upstream
+        uses: actions/checkout@v6
+        with:
+          repository: perixtar/Tech-OA-Interview-Questions
+          ref: master
+          path: .upstream
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Render Chinese pages
+        run: |
+          PYTHONDONTWRITEBYTECODE=1 python3 scripts/translate-zh.py --source .upstream
+          rm -rf .upstream
+          git diff --check
+
+      - name: Commit changes
+        shell: bash
+        run: |
+          git add -A README.md question-bank formats
+          if git diff --cached --quiet; then
+            echo "Chinese question bank is already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "同步中文题库"
+          git push origin HEAD:master

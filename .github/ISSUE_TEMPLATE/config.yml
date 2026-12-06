@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
+  - name: 提交新题（英文原仓库）
+    url: https://github.com/perixtar/Tech-OA-Interview-Questions/issues/new/choose
+    about: 新题和公司 / 链接 / 日期更正请提交到原仓库，本仓库只处理中文翻译。
   - name: FastPrep Discord
     url: https://discord.gg/kSbWpSGUTH
-    about: Ask quick questions or share follow-up context with the community.
+    about: 快速提问，或和社区补充更多信息。

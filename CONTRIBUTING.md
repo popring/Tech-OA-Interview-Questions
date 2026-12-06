@@ -1,50 +1,61 @@
-# Contributing
+# 贡献指南
 
-Thanks for helping keep the 2026 Tech OA tracker current. The repo is useful
-only if reports are specific, source-safe, and easy to verify.
+这是 [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions) 的中文翻译版。贡献分两类，去的地方不一样：
 
-## What To Submit
+| 你想做的事 | 去哪里 |
+| :-- | :-- |
+| 提交新题、纠正公司 / 链接 / 日期 | 原仓库（英文），见下文「提交新题」 |
+| 纠正中文翻译、补翻新题标题 | 本仓库，见下文「改进翻译」 |
 
-Good submissions include one or more of the following:
+## 改进翻译
 
-- A newly seen Online Assessment or interview question.
-- A correction to a company name, question title, practice link, or update date.
-- A missing FastPrep practice link for an existing row.
-- A stale or duplicate row that should be reviewed.
+题目数据和英文标题每小时从原仓库同步，中文标题来自 `translations/titles.json`（英文标题 → 中文标题）。
 
-## Submission Checklist
+- 改错译：在 `translations/titles.json` 里找到对应的英文 key，改它的值。
+- 补新题：没翻译的题目会直接显示英文。拿到未翻译清单的方法：
 
-When opening an issue, include:
+```bash
+git clone https://github.com/perixtar/Tech-OA-Interview-Questions ../upstream
+python3 scripts/translate-zh.py --source ../upstream --missing missing.json
+```
 
-- Company name.
-- Role, location, and recruiting season if known.
-- Question title or a short source-safe summary.
-- Date seen.
-- Source context, such as public post, candidate report, or your own anonymized experience.
-- FastPrep problem link if one already exists.
+把 `missing.json` 里的标题翻好加进 `titles.json`，再重新生成页面：
 
-The **Format** column and format-specific pages are maintained from FastPrep's
-public, candidate-safe catalogs. The complete question bank is the ordered,
-route-keyed union of `README.md` and `question-bank/page-N.md`; generated pages
-are kept below 400,000 bytes when possible and may never exceed 500,000 bytes.
-System design, low-level design/OOD, and AI coding catalog entries are
-reconciled into that union automatically every hour. Explicit metadata wins;
-legacy `/problems/` routes that predate the public catalog use the coding
-workspace's `Coding` fallback. Please do not guess a format from a title or
-company.
+```bash
+python3 scripts/translate-zh.py --source ../upstream
+```
 
-Please do not submit confidential screenshots, private recruiter messages,
-account-only assessment pages, or full proprietary problem statements. A short
-summary is enough for maintainers to verify the report and create a
-practice-safe entry.
+翻译约定：用中文工程师的常用说法；经典 LeetCode 题用力扣官方中文名（如 Two Sum → 两数之和）；API、LRU、LLM 等缩写和公司、产品名保留英文；中文与英文、数字之间加一个空格；译文里不要出现 `|`、`[`、`]`。
 
-## How Updates Are Reviewed
+`README.md`、`question-bank/`、`formats/` 都是脚本生成的，不要手改，下次同步会被覆盖。
 
-Maintainers check whether the report is specific, plausible, and safe to
-publish. Once verified, update the existing canonical route wherever it lives
-in the paginated question bank, or add a new row to the README table. Never copy
-a route between pages. Then refresh dates and regenerate the page boundaries,
-Format column, links, and filtered pages:
+## 提交新题
+
+以下内容请提交到原仓库（英文）：
+
+- 新遇到的在线笔试（OA）或面试题。
+- 公司名、题目标题、练习链接或更新日期的更正。
+- 已有题目缺少的 FastPrep 练习链接。
+- 过时或重复、需要复查的条目。
+
+### 提交清单
+
+开 issue 时请写上：
+
+- 公司名。
+- 岗位、地点和招聘季（如果知道）。
+- 题目标题，或一段不泄露机密的简短描述。
+- 见到的日期。
+- 来源，比如公开帖子、候选人反馈，或你自己的匿名经历。
+- FastPrep 题目链接（如果已经有）。
+
+**题型**一列和按题型分的页面，由 FastPrep 公开且对候选人安全的题目目录维护。完整题库是 `README.md` 和 `question-bank/page-N.md` 按题目链接去重、按顺序合并的结果；每个生成页面尽量控制在 400,000 字节以内，最大不超过 500,000 字节。系统设计、低层设计 / 面向对象设计、AI 编程这几类目录条目每小时自动合并进题库。明确标注的题型优先；公开目录出现之前的旧 `/problems/` 链接默认归为「算法」。请不要根据标题或公司去猜题型。
+
+请不要提交机密截图、招聘方私信、需要登录才能看到的测评页面，或完整的专有题面。写一段简短描述就足够维护者核实，并整理成可以公开练习的条目。
+
+### 更新怎么审核
+
+维护者会检查报告是否具体、可信、可以公开。核实之后，在分页题库里找到这道题现有的规范链接并更新；如果是新题，就在 README 表格里加一行。不要把同一个链接复制到别的页面。然后刷新日期，重新生成分页、题型列、链接和按题型分的页面：
 
 ```bash
 python3 scripts/refresh-freshness.py
@@ -52,26 +63,20 @@ python3 scripts/sync-practice-formats.py
 python3 scripts/sync-practice-formats.py --check
 ```
 
-The catalog sync uses only public fields such as route, title, company, sighting
-date, and practice format. It validates global route uniqueness, stable
-newest-first ordering, route conservation, and every generated page's byte
-limit. It does not export source URLs, answers, evaluator content, or restricted
-assessment material.
+目录同步只使用公开字段：链接、标题、公司、出现日期和题型。它会校验链接全局唯一、按时间倒序且顺序稳定、分页前后题目不丢不重，以及每个生成页面的字节上限。它不会导出来源链接、答案、评测内容或受限的测评材料。
 
-Prefer one issue per company/question so each report can be tracked
-independently.
+一道题（一家公司）开一个 issue，方便分别跟进。
 
-## Corrections
+### 更正
 
-For corrections, link the current README row and explain the exact change
-needed. Examples:
+更正时请附上当前 README 中那一行的链接，并说明具体要改什么。例如：
 
-- Broken practice link.
-- Typo in the question title.
-- Duplicate question row.
-- Incorrect company attribution.
+- 练习链接失效。
+- 题目标题有错字。
+- 题目重复。
+- 公司归属错误。
 
-## Community
+## 社区
 
-For quick discussion or follow-up context, join the FastPrep Discord:
+想快速讨论或补充信息，可以加入 FastPrep 的 Discord：
 https://discord.gg/kSbWpSGUTH

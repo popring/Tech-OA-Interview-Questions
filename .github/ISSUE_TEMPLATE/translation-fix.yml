@@ -1,0 +1,32 @@
+name: 翻译纠错
+description: 报告题目标题的中文翻译错误或不通顺。
+title: "[翻译]: 英文原题名"
+body:
+  - type: input
+    id: english-title
+    attributes:
+      label: 英文原题名
+      description: 页面上中文标题下方的英文小字。
+      placeholder: Design a Distributed Rate Limiter
+    validations:
+      required: true
+  - type: input
+    id: current
+    attributes:
+      label: 现在的译文
+      placeholder: 设计分布式限流器
+    validations:
+      required: true
+  - type: input
+    id: suggestion
+    attributes:
+      label: 建议的译文
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 理由（可选）
+      description: 比如力扣上的官方中文名、行业里的常用说法。
+    validations:
+      required: false
